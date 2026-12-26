@@ -1,7 +1,104 @@
 // Notes de mise à jour affichées dans Voksy (fenêtre « Nouveautés »).
 // Ajouter une entrée en tête de liste à chaque nouvelle version (même numéro que package.json).
 // kind : 'new' (Nouveau), 'better' (Amélioré), 'fix' (Corrigé)
+// title et items restent en français (le site les lit tels quels). Traductions facultatives dans
+// i18n : { en: { title, items: [...] }, 'pt-BR': {...}, ru: {...} }, items dans le même ordre ;
+// une langue absente, ou une version plus ancienne sans i18n, s'affiche en français.
 export const CHANGELOG = [
+  {
+    version: '0.14.0',
+    date: '2026-12-26',
+    title: 'Tes jeux en français',
+    items: [
+      ['new', "Nouveau plugin « Traducteur en jeu » : appuie sur Alt + X pendant une partie et les textes anglais du jeu s'affichent en français, au même endroit et dans des couleurs proches. Ajoute-le depuis la page Plugins."],
+      ['new', "La traduction se fait sur ton PC avec le moteur de Firefox : gratuite, sans compte, et rien de ton écran n'est envoyé sur Internet. 37 Mo sont téléchargés la première fois. Rien n'est injecté dans Roblox."],
+      ['new', "Tu peux changer la touche, ou lancer la traduction dès que Roblox s'ouvre. Si un jeu est mal traduit en français, mets-le en anglais : Voksy traduira le texte d'origine."],
+    ],
+    i18n: {
+      en: {
+        title: "Your games in French",
+        items: [
+          "New “In-game translator” plugin: press Alt + X while playing and the game's English text shows in French, in the same place and in similar colors. Add it from the Plugins page.",
+          "Translation happens on your PC with Firefox's engine: free, no account, and nothing on your screen is sent over the Internet. 37 MB are downloaded the first time. Nothing is injected into Roblox.",
+          "You can change the key, or start translating as soon as Roblox opens. For now it only translates from English into French.",
+        ],
+      },
+      'pt-BR': {
+        title: "Seus jogos em francês",
+        items: [
+          "Novo plugin “Tradutor no jogo”: aperte Alt + X durante a partida e os textos em inglês do jogo aparecem em francês, no mesmo lugar e em cores parecidas. Adicione na página Plugins.",
+          "A tradução é feita no seu PC com o mecanismo do Firefox: grátis, sem conta, e nada da sua tela é enviado pela Internet. São baixados 37 MB na primeira vez. Nada é injetado no Roblox.",
+          "Você pode trocar a tecla ou começar a traduzir assim que o Roblox abrir. Por enquanto, só do inglês para o francês.",
+        ],
+      },
+      ru: {
+        title: "Твои игры на французском",
+        items: [
+          "Новый плагин «Переводчик в игре»: нажми Alt + X во время игры, и английский текст появится на французском, на том же месте и в похожих цветах. Добавь его на странице «Плагины».",
+          "Перевод выполняется на твоём ПК движком Firefox: бесплатно, без аккаунта, и ничего с экрана не отправляется в интернет. В первый раз скачивается 37 МБ. В Roblox ничего не внедряется.",
+          "Можно сменить клавишу или включать перевод сразу после запуска Roblox. Пока только с английского на французский.",
+        ],
+      },
+    },
+  },
+  {
+    version: '0.13.1',
+    date: '2026-11-12',
+    title: 'Erreurs traduites',
+    items: [
+      ['fix', "Les messages d'erreur des amis et du chat (pseudo introuvable, groupe complet, message refusé…) s'affichent maintenant dans ta langue, comme le reste de Voksy."],
+    ],
+    i18n: {
+      en: {
+        title: 'Translated errors',
+        items: ['Friends and chat error messages (username not found, group full, message refused…) now show in your language, like the rest of Voksy.'],
+      },
+      'pt-BR': {
+        title: 'Erros traduzidos',
+        items: ['As mensagens de erro de amigos e do chat (usuário não encontrado, grupo cheio, mensagem recusada…) agora aparecem no seu idioma, como o resto do Voksy.'],
+      },
+      ru: {
+        title: 'Ошибки переведены',
+        items: ['Сообщения об ошибках в друзьях и чате (ник не найден, группа заполнена, сообщение отклонено…) теперь показываются на твоём языке, как и весь Voksy.'],
+      },
+    },
+  },
+  {
+    version: '0.13.0',
+    date: '2026-11-12',
+    title: 'Voksy parle ta langue',
+    items: [
+      ['new', "Voksy existe maintenant en anglais, en portugais (Brésil) et en russe, en plus du français. Choisis ta langue dans Réglages › Général, ou laisse « Automatique » suivre la langue de Windows."],
+      ['better', "Tout est traduit : les pages, le chat rapide en jeu, les notifications, le menu de la barre des tâches, l'écran de démarrage et les messages d'erreur. Les dates et les nombres s'écrivent à la façon de chaque langue."],
+      ['better', "Changer de langue s'applique tout de suite : l'interface se recharge en une seconde et te ramène sur le réglage."],
+    ],
+    i18n: {
+      en: {
+        title: 'Voksy speaks your language',
+        items: [
+          'Voksy is now available in English, Brazilian Portuguese and Russian, as well as French. Pick your language in Settings › General, or leave it on “Automatic” to follow your Windows language.',
+          'Everything is translated: pages, in-game quick chat, notifications, the taskbar menu, the splash screen and error messages. Dates and numbers are written the way each language writes them.',
+          'Changing language applies right away: the interface reloads in a second and takes you back to the setting.',
+        ],
+      },
+      'pt-BR': {
+        title: 'O Voksy fala a sua língua',
+        items: [
+          'O Voksy agora está disponível em inglês, português do Brasil e russo, além do francês. Escolha seu idioma em Configurações › Geral, ou deixe em “Automático” para seguir o idioma do Windows.',
+          'Tudo foi traduzido: as páginas, o chat rápido no jogo, as notificações, o menu da barra de tarefas, a tela de abertura e as mensagens de erro. Datas e números aparecem no formato de cada idioma.',
+          'Mudar de idioma vale na hora: a interface recarrega em um segundo e volta para a configuração.',
+        ],
+      },
+      ru: {
+        title: 'Voksy говорит на твоём языке',
+        items: [
+          'Теперь Voksy доступен на английском, бразильском португальском и русском, а не только на французском. Выбери язык в разделе «Настройки › Общие» или оставь «Автоматически», чтобы он совпадал с языком Windows.',
+          'Переведено всё: страницы, быстрый чат в игре, уведомления, меню в панели задач, заставка и сообщения об ошибках. Даты и числа записываются так, как принято в каждом языке.',
+          'Смена языка применяется сразу: интерфейс перезагружается за секунду и возвращает тебя к настройке.',
+        ],
+      },
+    },
+  },
   {
     version: '0.12.2',
     date: '2026-11-12',
